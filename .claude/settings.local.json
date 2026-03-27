@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run:*)",
+      "Bash(npm install:*)",
+      "Bash(mv fate-grand-order.md anime/)",
+      "Bash(mv one-piece.md manga/)",
+      "Bash(mv elden-ring.md game/)",
+      "Bash(mv collar-malice.md game/)",
+      "Bash(mv sample.md game/)",
+      "Bash(ipconfig)",
+      "Bash(findstr \"IPv4\")",
+      "Bash(grep -v \"^\\\\./$\")",
+      "Bash(\"- 自然扩散和衰减动画\")",
+      "Bash(taskkill /F /IM node.exe)",
+      "Bash(npm uninstall:*)",
+      "WebSearch"
+    ]
+  }
+}

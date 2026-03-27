@@ -1,0 +1,29 @@
+/* 自定义滚动条样式 */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(255, 224, 225, 0.1);
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(135deg, #ffb6c1, #d4ebff);
+  border-radius: 10px;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(135deg, #ff9eb5, #b0d4ff);
+}
+
+/* 选中文本样式 */
+::selection {
+  background: rgba(255, 182, 193, 0.3);
+  color: #4a5568;
+}
+
+::-moz-selection {
+  background: rgba(255, 182, 193, 0.3);
+  color: #4a5568;
+}

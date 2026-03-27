@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pandoc \"使用多个教师助手的密集引导知识蒸馏_完整翻译.md\" -o \"使用多个教师助手的密集引导知识蒸馏_完整翻译.pdf\" --pdf-engine=xelatex -V CJKmainfont=\"SimSun\" -V geometry:margin=2.5cm)",
+      "Bash(ls -la *.md)",
+      "Bash(powershell -Command \"Get-ChildItem -Filter ''*.md'' | Select-Object Name\")",
+      "Bash(powershell -Command \"Test-Path ''使用多个教师助手的密集引导知识蒸馏_完整翻译.md''\")"
+    ]
+  }
+}
